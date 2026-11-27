@@ -18,7 +18,7 @@ public class Address
 
     public bool IsInUsa()
     {
-        return _country.Trim().ToUpper() == "USA";
+        return _country.ToUpper() == "USA";
     }
 
     public string GetFullAddress()
