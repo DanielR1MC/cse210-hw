@@ -1,0 +1,5 @@
+4250
+SimpleGoal:sleep well,sleep,60,False
+EternalGoal:read scripture,read,100
+ChecklistGoal:study type shi,ye,10,100,5,0
+EternalGoal:yep,sure,250
